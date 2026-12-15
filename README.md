@@ -72,7 +72,7 @@ The main goal of this project is to provide a smart assistant that can:
 
 ### 1. Landing Page (Home)
 
-![Landing Page](./Screenshot%2026-12-15%205157.png)
+![Landing Page](./Screenshot%202026-12-15%20205157.png)
 
 ### 2. AI Chat Workspace
 
@@ -92,4 +92,4 @@ The main goal of this project is to provide a smart assistant that can:
 
 ### 6. Three-Level Answering System (Answer Only, One-Sentence & Detailed)
 
-![Three-Level Answering System](./Gemini_Generated_Image_1f0ai4.png)
+![Three-Level Answering System](./Gemini_Generated_Image_1f0ai41f0ai41f0a%20(1).png)
