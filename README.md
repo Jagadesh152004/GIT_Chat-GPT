@@ -68,38 +68,28 @@ The main goal of this project is to provide a smart assistant that can:
   ✨ In short:
    This project is a next-gen chat assistant that combines chat + vision AI, providing a multi-modal experience where users can interact with GPT-4 using both text and images, all inside a smooth and modern interface.
 
-   ### STARTING PAGE 
+## 📸 Application Screenshots
 
-   ![image alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/99e66a2d13bd5db8a84d5200aed5d803688863db/Screenshot%202025-09-26%20105032.png)
+### 1. Landing Page (Home)
 
-   ### STARTING NORMAL CHAT WITH CHATGPT_4
+![Landing Page](./Screenshot%202026-12-15%20194806.png)
 
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/982c138e6781b4b0d11118ff6be16f5038ba14df/Screenshot%202025-09-26%20105245.png)
+### 2. AI Chat Workspace
 
-   ### NORMAL ASKING QUERY WITH CHATGPT 4
+![AI Chat Workspace](./Screenshot%202026-12-15%20195246.png)
 
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/daa3c5b891a9a0da385386175da57f7e2908ba88/Screenshot%202025-09-26%20105521.png)
+### 3. Developer API Configuration
 
-   ### UPLOADING SCREENSHOT 
+![API Configuration Dashboard](./Screenshot%202026-12-15%20195127.png)
 
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/09a4bcf430db4e7ef93924675bb862d511299c72/Screenshot%202025-09-26%20120730.png)
+### 4. Starting Normal Chat with Azure GPT-4
 
-   ### SAMPLE SCREENSHOT
+![Normal Chat Session](./Screenshot%202026-12-15%20195235.png)
 
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/fbeac6d69afc34c7d473cc62e227b9fe39b4b76c/Screenshot%202025-09-13%20112117.png)
+### 5. Sample Screenshot Input
 
-   ### CHOOSING THE LEVEL WITH SUCCESSFUL POPUP MESSAGE
+![Sample Screenshot](./Screenshot%202025-09-13%20112117.png)
 
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/7929b0f8f508183c2e5a9f8af00adea0a1e5eaa9/Screenshot%202025-09-26%20105738.png)
+### 6. Three-Level Answering System (Answer Only, One-Sentence & Detailed)
 
-   ### FIRTS LEVEL - ONLY ANSWER
-
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/7d0b9781f0c3c8bc617ef147a6860ca18427cc10/Screenshot%202025-09-26%20110812.png)
-
-   ### SECOND LEVEL - EXPLAIN IN ONE SENTENCE
-
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/bb50b9f335f3ee5bf47e651ac7b700202f19a9a8/Screenshot%202025-09-26%20110903.png)
-
-   ### THIRD LEVEL - EXPLAIN IN MORE DETAIL
-
-   ![image_alt](https://github.com/Jagadesh152004/GIT_Chat-GPT/blob/90a1119e3d71582fd76b5970a3c3b6f53318508d/Screenshot%202025-09-26%20110953.png)
+![Three-Level Answering System](./Gemini_Generated_Image_1f0ai4.png)
