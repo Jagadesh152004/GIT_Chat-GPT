@@ -80,11 +80,11 @@ The main goal of this project is to provide a smart assistant that can:
 
 ### 3. Developer API Configuration
 
-![API Configuration Dashboard](./Screenshot%202026-12-15%20195127.png)
+![API Configuration Dashboard](./Screenshot%202026-12-15%20195235.png)
 
 ### 4. Starting Normal Chat with Azure GPT-4
 
-![Normal Chat Session](./Screenshot%202026-12-15%20195235.png)
+![Normal Chat Session](./Screenshot%202026-12-15%20195127.png)
 
 ### 5. Sample Screenshot Input
 
