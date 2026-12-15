@@ -72,7 +72,7 @@ The main goal of this project is to provide a smart assistant that can:
 
 ### 1. Landing Page (Home)
 
-![Landing Page](./Screenshot%202026-12-15%20194806.png)
+![Landing Page](./Screenshot%2026-12-15%205157.png)
 
 ### 2. AI Chat Workspace
 
